@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>🟢 Open to work: Entry-Level SOC Analyst / Junior Security Analyst</b>
+  <b>Open to work: Entry-Level SOC Analyst / Junior Security Analyst</b>
 </p>
 
 ---
@@ -75,20 +75,6 @@
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>📖 New to cybersecurity? Quick glossary</b></summary>
-<br>
-
-| Term | Meaning |
-|---|---|
-| **SOC** | Security Operations Center: the team that monitors an organization for cyberattacks |
-| **SIEM** | A system (like Splunk) that collects logs from every device to spot suspicious activity |
-| **Detection** | A rule that raises an alert when behavior matches a known attack technique |
-| **MITRE ATT&CK** | A global catalog of how real attackers operate |
-| **SOAR** | Automation that handles repetitive incident-response tasks |
-
-</details>
 
 ---
 
@@ -186,3 +172,9 @@ Multi-layer network defense system combining:
 | [Multimedia-Signal-Huffman-Fourier](https://github.com/ahhmedmostafaa/Multimedia-Signal-Huffman-Fourier) | Huffman compression and Fourier transform signal analysis |
 
 </details>
+
+---
+
+<p align="center">
+  <i>"Defending networks, one packet at a time."</i>
+</p>
