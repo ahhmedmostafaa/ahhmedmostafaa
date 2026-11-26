@@ -79,14 +79,12 @@
 
 ### 🚀 Featured Projects
 
-#### 🛡️ [SOC Home Lab — SIEM, Detection Engineering & SOAR Automation](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
-Enterprise-style Security Operations Center built end-to-end from scratch:
-- 📊 **Splunk Enterprise** SIEM fed by Sysmon, Windows audit policy, and pfSense logs across an Active Directory domain
-- 🎯 **10 custom SPL detections** mapped to **MITRE ATT&CK**, each validated against a real attack (Kerberoasting, LSASS dumping, brute force, log clearing, and more)
-- 🔍 **4 manual threat hunts** covering PowerShell obfuscation, LOLBins, off-hours logons, and lateral movement
-- ☁️ **Hybrid cloud monitoring** of a public Azure VM over a secure ngrok/HEC tunnel
-- 🤖 **Shuffle SOAR** playbooks with VirusTotal/AbuseIPDB enrichment, Telegram human-in-the-loop approval, and live IP blocking on pfSense
-- 📈 **SOC Detection Overview dashboard** with alert volume, MITRE coverage, and log-ingestion health
+#### 🛡️ [SOC Home Lab — SIEM, Detection Engineering & SOAR](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
+Enterprise-style SOC covering the full detect → investigate → respond cycle:
+- 📊 **Splunk SIEM** ingesting Sysmon, Windows audit, and pfSense logs from an Active Directory domain
+- 🎯 **10 custom detections** mapped to **MITRE ATT&CK**, each validated against a live attack
+- 🔍 **Threat hunting** and hybrid **Azure** monitoring over a secure tunnel
+- 🤖 **Shuffle SOAR** with threat-intel enrichment, Telegram approval, and automated pfSense blocking
 
 #### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
 Multi-layer network defense system combining:
