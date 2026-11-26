@@ -11,10 +11,6 @@
   <a href="https://ahhmedmostafaa.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 </p>
 
-<p align="center">
-  <b>Open to work: Entry-Level SOC Analyst / Junior Security Analyst</b>
-</p>
-
 ---
 
 ### 🧑‍💻 About Me
