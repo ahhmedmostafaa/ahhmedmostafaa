@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ahmed Mostafa Hussein</h1>
-<h3 align="center">Emerging SOC & Cybersecurity Analyst | Network Defense | Threat Detection</h3>
+<h3 align="center">Emerging SOC & Cybersecurity Analyst | SIEM & Detection Engineering | Network Defense</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=SOC+Analyst+%7C+Cybersecurity+Enthusiast;Network+Defense+%26+Threat+Detection;SIEM+%7C+IDS%2FIPS+%7C+Python+Security+Scripting;Turning+Logs+Into+Actionable+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=SOC+Analyst+%7C+Cybersecurity+Enthusiast;Splunk+%7C+Sysmon+%7C+MITRE+ATT%26CK+Detections;SOAR+Automation+%7C+Incident+Response;Network+Defense+%26+Threat+Hunting;Turning+Logs+Into+Actionable+Intelligence" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,8 @@
 
 ### 🧑‍💻 About Me
 - 🎓 Bachelor of Computer Science student
-- 🛡️ Specializing in **SOC Analysis**, **Incident Response**, **Vulnerability Assessment**, and **Network Defense**
+- 🛡️ Specializing in **SOC Analysis**, **Detection Engineering**, **Incident Response**, **Vulnerability Assessment**, and **Network Defense**
+- 🔎 Built an enterprise-style **SOC home lab** with Splunk, custom **MITRE ATT&CK-mapped detections**, threat hunting, and **SOAR automation**
 - 🧪 Hands-on experience configuring **Fortinet** and **Sophos** enterprise firewalls (policies, NAT, VPN tunnels)
 - 🌐 Solid networking foundation: VLANs, OSPF, static routing (CCNA training background)
 - 🐍 Building security automation tools with **Python** and analyzing threats with **ML (XGBoost)**
@@ -28,13 +29,22 @@
 
 <table>
 <tr>
-<td valign="top"><b>SOC / Security</b></td>
+<td valign="top"><b>SIEM & Detection</b></td>
 <td>
-<img src="https://img.shields.io/badge/SIEM-000000?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Suricata%20IDS-000000?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/Zeek-0A0A0A?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/MITRE%20ATT%26CK-D32F2F?style=for-the-badge" height="28"/>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Offensive & Assessment</b></td>
+<td>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/OpenVAS-4CAF50?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" height="28"/>
 </td>
 </tr>
 <tr>
@@ -47,10 +57,18 @@
 </td>
 </tr>
 <tr>
+<td valign="top"><b>Cloud & Automation</b></td>
+<td>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Shuffle%20SOAR-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28"/>
+</td>
+</tr>
+<tr>
 <td valign="top"><b>Systems & Scripting</b></td>
 <td>
+<img src="https://img.shields.io/badge/Windows%20Server-Active%20Directory-0078D4?style=for-the-badge&logo=windows&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="28"/>
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="28"/>
 </td>
@@ -59,7 +77,16 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
+
+#### 🛡️ [SOC Home Lab — SIEM, Detection Engineering & SOAR Automation](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
+Enterprise-style Security Operations Center built end-to-end from scratch:
+- 📊 **Splunk Enterprise** SIEM fed by Sysmon, Windows audit policy, and pfSense logs across an Active Directory domain
+- 🎯 **10 custom SPL detections** mapped to **MITRE ATT&CK**, each validated against a real attack (Kerberoasting, LSASS dumping, brute force, log clearing, and more)
+- 🔍 **4 manual threat hunts** covering PowerShell obfuscation, LOLBins, off-hours logons, and lateral movement
+- ☁️ **Hybrid cloud monitoring** of a public Azure VM over a secure ngrok/HEC tunnel
+- 🤖 **Shuffle SOAR** playbooks with VirusTotal/AbuseIPDB enrichment, Telegram human-in-the-loop approval, and live IP blocking on pfSense
+- 📈 **SOC Detection Overview dashboard** with alert volume, MITRE coverage, and log-ingestion health
 
 #### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
 Multi-layer network defense system combining:
@@ -71,6 +98,17 @@ Multi-layer network defense system combining:
 ---
 
 ### 📂 All Projects
+
+<details>
+<summary><b>🛡️ Cybersecurity & SOC</b></summary>
+<br>
+
+| Project | Description |
+|---|---|
+| [SOC-SIEM-SOAR-HomeLab](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab) | Splunk SIEM, 10 MITRE-mapped detections, threat hunting, Azure hybrid monitoring, and Shuffle SOAR automation |
+| [AI_Powered_Cybersecurity_Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab) | XGBoost + Suricata + Zeek detection pipeline with automated pfSense blocking |
+
+</details>
 
 <details>
 <summary><b>🌐 Networking</b></summary>
