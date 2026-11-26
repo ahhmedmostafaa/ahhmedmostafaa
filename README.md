@@ -1,31 +1,41 @@
-<h1 align="center">Hi 👋, I'm Ahmed Mostafa Hussein</h1>
-<h3 align="center">Emerging SOC & Cybersecurity Analyst | SIEM & Detection Engineering | Network Defense</h3>
+<h1 align="center">Ahmed Mostafa Hussein</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=SOC+Analyst+%7C+Cybersecurity+Enthusiast;Splunk+%7C+Sysmon+%7C+MITRE+ATT%26CK+Detections;SOAR+Automation+%7C+Incident+Response;Network+Defense+%26+Threat+Hunting;Turning+Logs+Into+Actionable+Intelligence" alt="Typing SVG" />
+  <b>SOC Analyst &nbsp;|&nbsp; Detection Engineering &nbsp;|&nbsp; Network Defense</b><br>
+  <sub>Splunk · Sysmon · MITRE ATT&amp;CK · SOAR Automation · Incident Response</sub>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmedmostafahussein"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:a7medmostafa7777@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:a7medmostafa7777@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://ahhmedmostafaa.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🧑‍💻 About Me
-- 🎓 Bachelor of Computer Science student
-- 🛡️ Specializing in **SOC Analysis**, **Detection Engineering**, **Incident Response**, **Vulnerability Assessment**, and **Network Defense**
-- 🔎 Built an enterprise-style **SOC home lab** with Splunk, custom **MITRE ATT&CK-mapped detections**, threat hunting, and **SOAR automation**
-- 🧪 Hands-on experience configuring **Fortinet** and **Sophos** enterprise firewalls (policies, NAT, VPN tunnels)
-- 🌐 Solid networking foundation: VLANs, OSPF, static routing (CCNA training background)
-- 🐍 Building security automation tools with **Python** and analyzing threats with **ML (XGBoost)**
-- 📡 Actively seeking an **entry-level SOC Analyst** role to apply my skills in a real SOC environment
-- 📫 Reach me at **a7medmostafa7777@gmail.com**
+## Professional Summary
+
+Computer Science student and aspiring **entry-level SOC Analyst** with hands-on experience building and operating a complete security monitoring pipeline: log collection, custom detections mapped to MITRE ATT&CK, threat hunting, and automated incident response. Backed by a strong networking foundation (CCNA-level training) and practical experience configuring enterprise firewalls (Fortinet, Sophos).
+
+I learn by building. Every detection in my lab fires because the attack was actually executed against it.
+
+**Currently seeking:** SOC Analyst (L1) / Junior Security Analyst roles.
 
 ---
 
-### 🛠️ Tools & Technologies
+## Core Competencies
+
+| Domain | What I do |
+|---|---|
+| **SIEM & Detection Engineering** | Write and validate custom SPL detections, map them to MITRE ATT&CK, and monitor log-ingestion health |
+| **Threat Hunting** | Hunt for PowerShell obfuscation, LOLBins, off-hours logons, and lateral movement indicators |
+| **Incident Response & SOAR** | Automate enrichment, notification, and approval-gated containment with Shuffle |
+| **Network Defense** | Configure firewalls, NAT, and VPN tunnels; design VLAN, OSPF, and EtherChannel networks |
+| **Security Automation & ML** | Python tooling and XGBoost-based intrusion detection |
+
+---
+
+## Technical Skills
 
 <table>
 <tr>
@@ -73,41 +83,46 @@
 </tr>
 </table>
 
----
-
-### 🚀 Featured Projects
-
-#### 🛡️ [SOC Home Lab — SIEM, Detection Engineering & SOAR](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
-Enterprise-style SOC covering the full detect → investigate → respond cycle:
-- 📊 **Splunk SIEM** ingesting Sysmon, Windows audit, and pfSense logs from an Active Directory domain
-- 🎯 **10 custom detections** mapped to **MITRE ATT&CK**, each validated against a live attack
-- 🔍 **Threat hunting** and hybrid **Azure** monitoring over a secure tunnel
-- 🤖 **Shuffle SOAR** with threat-intel enrichment, Telegram approval, and automated pfSense blocking
-
-#### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
-Multi-layer network defense system combining:
-- 🤖 **XGBoost ML model** — 98.94% detection accuracy
-- 🚨 **Suricata IDS** for real-time traffic monitoring
-- 📊 **Zeek** for network security monitoring
-- 🔥 **Automated pfSense blocking** — 100% detection rate with 872ms mean time-to-mitigate (MTTM)
+**Frameworks:** MITRE ATT&CK &nbsp;·&nbsp; **Platforms:** VMware, Azure, Docker
 
 ---
 
-### 📂 All Projects
+## Featured Projects
+
+### [SOC Home Lab: SIEM, Detection Engineering & SOAR](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
+
+An enterprise-style Security Operations Center built from scratch, covering the full detect → investigate → respond cycle across an Active Directory domain, endpoints, a firewall, and a hybrid Azure asset.
+
+| Detections | Threat Hunts | SOAR Workflows | Dashboard | Cloud |
+|:---:|:---:|:---:|:---:|:---:|
+| **10** custom SPL, MITRE-mapped | **4** manual hunts | **5** (master playbook + 4 sub-workflows) | **7** panels | **Azure** via secure tunnel |
+
+- **Telemetry:** Sysmon, Windows Advanced Audit Policy, and pfSense logs ingested into Splunk Enterprise
+- **Detections:** Kerberoasting, LSASS credential dumping, brute force, log clearing, scheduled-task and registry persistence, and more, each validated against a real attack
+- **Automation:** VirusTotal and AbuseIPDB enrichment, Telegram human-in-the-loop approval, and live IP blocking on pfSense
+
+<sub><b>Stack:</b> Splunk · Sysmon · Active Directory · pfSense · Shuffle SOAR · Azure · Docker · Kali Linux</sub>
+
+### [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
+
+A multi-layer network defense system that combines machine learning with signature-based detection and automated containment.
+
+| Detection Accuracy | Detection Rate | Mean Time-to-Mitigate |
+|:---:|:---:|:---:|
+| **98.94%** (XGBoost) | **100%** | **872 ms** |
+
+- **Detection:** XGBoost classifier alongside Suricata IDS for real-time traffic monitoring
+- **Visibility:** Zeek for network security monitoring
+- **Response:** Automated pfSense blocking of detected threats
+
+<sub><b>Stack:</b> Python · XGBoost · Suricata · Zeek · pfSense</sub>
+
+---
+
+## More Projects
 
 <details>
-<summary><b>🛡️ Cybersecurity & SOC</b></summary>
-<br>
-
-| Project | Description |
-|---|---|
-| [SOC-SIEM-SOAR-HomeLab](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab) | Splunk SIEM, 10 MITRE-mapped detections, threat hunting, Azure hybrid monitoring, and Shuffle SOAR automation |
-| [AI_Powered_Cybersecurity_Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab) | XGBoost + Suricata + Zeek detection pipeline with automated pfSense blocking |
-
-</details>
-
-<details>
-<summary><b>🌐 Networking</b></summary>
+<summary><b>Networking</b></summary>
 <br>
 
 | Project | Description |
@@ -119,7 +134,7 @@ Multi-layer network defense system combining:
 </details>
 
 <details>
-<summary><b>🤖 AI, Machine Learning & NLP</b></summary>
+<summary><b>AI, Machine Learning & NLP</b></summary>
 <br>
 
 | Project | Description |
@@ -132,7 +147,7 @@ Multi-layer network defense system combining:
 </details>
 
 <details>
-<summary><b>🔌 Embedded Systems & IoT</b></summary>
+<summary><b>Embedded Systems & IoT</b></summary>
 <br>
 
 | Project | Description |
@@ -143,7 +158,7 @@ Multi-layer network defense system combining:
 </details>
 
 <details>
-<summary><b>💻 Applications & Software Engineering</b></summary>
+<summary><b>Applications & Software Engineering</b></summary>
 <br>
 
 | Project | Description |
@@ -157,7 +172,7 @@ Multi-layer network defense system combining:
 </details>
 
 <details>
-<summary><b>🧮 Data Structures & Algorithms</b></summary>
+<summary><b>Data Structures & Algorithms</b></summary>
 <br>
 
 | Project | Description |
@@ -172,6 +187,12 @@ Multi-layer network defense system combining:
 
 ---
 
-<p align="center">
-  <i>"Defending networks, one packet at a time."</i>
+## Get in Touch
+
+I'm actively looking for an entry-level SOC Analyst opportunity and happy to talk about detection engineering, threat hunting, or anything security.
+
+<p>
+  <a href="https://www.linkedin.com/in/ahmedmostafahussein"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:a7medmostafa7777@gmail.com"><b>a7medmostafa7777@gmail.com</b></a> &nbsp;·&nbsp;
+  <a href="https://ahhmedmostafaa.github.io/My_Portfolio/"><b>Portfolio</b></a>
 </p>
