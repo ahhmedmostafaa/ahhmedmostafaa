@@ -35,7 +35,7 @@
 <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Suricata%20IDS-000000?style=for-the-badge" height="28"/>
 <img src="https://img.shields.io/badge/Zeek-0A0A0A?style=for-the-badge" height="28"/>
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-D32F2F?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/MITRE_ATTACK-D32F2F?style=for-the-badge" height="28"/>
 </td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <td valign="top"><b>Cloud & Automation</b></td>
 <td>
 <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" height="28"/>
-<img src="https://img.shields.io/badge/Shuffle_SOAR-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Shuffle-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28"/>
 </td>
 </tr>
