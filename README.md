@@ -18,29 +18,13 @@
 ---
 
 ### 🧑‍💻 About Me
-
-I'm a Computer Science student who builds and tests real security systems, so I can show employers what I can do, not just what I've studied.
-
-**In simple terms:** a SOC (Security Operations Center) analyst is like a security guard for a company's digital systems. They watch for signs of an attack, decide what is real and what is a false alarm, and act before damage is done. That is the work I train for every day.
-
-- 🛡️ **Focus:** SOC Analysis, Detection Engineering, Incident Response, Vulnerability Assessment, Network Defense
-- 🔎 **Built an enterprise-style SOC lab** with Splunk, 10 custom MITRE ATT&CK-mapped detections, threat hunting, and automated response
-- 🧪 **Hands-on with enterprise firewalls:** Fortinet and Sophos (policies, NAT, VPN tunnels)
-- 🌐 **Strong networking base:** VLANs, OSPF, static routing (CCNA training background)
-- 🐍 **Automation & AI:** Python security tooling and an XGBoost-based intrusion detection model
-- 📫 **Reach me:** a7medmostafa7777@gmail.com
-
----
-
-### 💼 What I Bring to a Security Team
-
-| What I do | In plain English |
-|---|---|
-| 🔍 **Detect attacks** | Write custom alerts that catch real attack techniques (password guessing, stolen credentials, log tampering) |
-| 🧠 **Investigate alerts** | Tell real threats from false alarms and understand what an attacker was trying to do |
-| 🕵️ **Hunt for hidden threats** | Search for suspicious activity that automatic alerts might miss |
-| ⚡ **Speed up response** | Automate repetitive work so threats are blocked in seconds, with a human approving critical actions |
-| 🌐 **Protect networks** | Configure firewalls, VPNs, and segmented networks so attackers have fewer ways in |
+- 🎓 Bachelor of Computer Science student
+- 🛡️ Specializing in **SOC Analysis**, **Detection Engineering**, **Incident Response**, **Vulnerability Assessment**, and **Network Defense**
+- 🧪 Hands-on experience with **Fortinet** and **Sophos** enterprise firewalls (policies, NAT, VPN tunnels)
+- 🌐 Networking foundation: VLANs, OSPF, static routing (CCNA training background)
+- 🐍 Python security automation and ML-based threat detection (**XGBoost**)
+- 📡 Seeking an **entry-level SOC Analyst** role
+- 📫 Reach me at **a7medmostafa7777@gmail.com**
 
 ---
 
@@ -98,13 +82,11 @@ I'm a Computer Science student who builds and tests real security systems, so I 
 
 | Term | Meaning |
 |---|---|
-| **SOC** | Security Operations Center: the team that monitors a company for cyberattacks around the clock |
-| **SIEM** | A system (like Splunk) that collects logs from every device and helps spot suspicious activity |
-| **Detection** | A rule that raises an alert when it sees behavior that matches a known attack technique |
-| **MITRE ATT&CK** | A worldwide catalog of how real attackers operate, used to organize and measure defenses |
-| **Threat Hunting** | Proactively searching for attackers who slipped past automatic alerts |
-| **SOAR** | Automation that handles the repetitive parts of incident response, so analysts can focus on decisions |
-| **IDS / Firewall** | Tools that watch network traffic for attacks and block unwanted connections |
+| **SOC** | Security Operations Center: the team that monitors an organization for cyberattacks |
+| **SIEM** | A system (like Splunk) that collects logs from every device to spot suspicious activity |
+| **Detection** | A rule that raises an alert when behavior matches a known attack technique |
+| **MITRE ATT&CK** | A global catalog of how real attackers operate |
+| **SOAR** | Automation that handles repetitive incident-response tasks |
 
 </details>
 
@@ -112,50 +94,19 @@ I'm a Computer Science student who builds and tests real security systems, so I 
 
 ### 🚀 Featured Projects
 
-#### 🛡️ [SOC Home Lab: SIEM, Detection Engineering & SOAR Automation](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
-
-> **In plain English:** I built a miniature company network, attacked it on purpose, and set up the tools that catch those attacks and respond automatically, the same way a real security team would.
-
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35}}}%%
-flowchart LR
-    A["🧨 Simulated<br/>Attack"] --> B["📊 Logs Collected<br/>in Splunk"]
-    B --> C["🚨 Custom Detection<br/>Raises Alert"]
-    C --> D["🔎 Automatic<br/>Threat-Intel Check"]
-    D --> E["✅ Analyst Approves<br/>via Telegram"]
-    E --> F["🔥 Attacker Blocked<br/>on Firewall"]
-
-    style A fill:#c62828,color:#fff
-    style C fill:#ef6c00,color:#fff
-    style E fill:#1565c0,color:#fff
-    style F fill:#2e7d32,color:#fff
-```
-
-| 🎯 Detections | 🔍 Threat Hunts | 🤖 SOAR Workflows | 📈 Dashboard | ☁️ Cloud |
-|:---:|:---:|:---:|:---:|:---:|
-| **10** custom, MITRE-mapped | **4** manual hunts | **5** (master + 4 sub-workflows) | **7** panels | **Azure** via secure tunnel |
-
-- 📊 **Splunk Enterprise** SIEM fed by Sysmon, Windows audit policy, and pfSense logs across an Active Directory domain
-- 🎯 **Every detection validated** against a real attack: Kerberoasting, LSASS credential dumping, brute force, log clearing, and more
-- ☁️ **Hybrid monitoring** of a public Azure VM over a secure ngrok/HEC tunnel
-- 🤖 **Shuffle SOAR** with VirusTotal/AbuseIPDB enrichment, Telegram human-in-the-loop approval, and live IP blocking on pfSense
-
-<sub><b>Stack:</b> Splunk · Sysmon · Active Directory · pfSense · Shuffle SOAR · Azure · Docker · Kali Linux</sub>
+#### 🛡️ [SOC Home Lab: SIEM, Detection Engineering & SOAR](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
+Enterprise-style SOC built from scratch:
+- 📊 **Splunk SIEM** fed by Sysmon, Windows audit policy, and pfSense logs across an Active Directory domain
+- 🎯 **10 custom detections** mapped to **MITRE ATT&CK**, each validated against a real attack
+- 🔍 **4 threat hunts** and hybrid **Azure** monitoring over a secure tunnel
+- 🤖 **Shuffle SOAR** with threat-intel enrichment, Telegram approval, and automated pfSense blocking
 
 #### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
-
-> **In plain English:** a security system that uses machine learning to recognize attacks in network traffic and block them automatically, in under a second.
-
-| 🤖 ML Accuracy | 🚨 Detection Rate | ⚡ Mean Time-to-Mitigate |
-|:---:|:---:|:---:|
-| **98.94%** (XGBoost) | **100%** | **872 ms** |
-
-- 🤖 **XGBoost ML model** for intelligent threat classification
+Multi-layer network defense system combining:
+- 🤖 **XGBoost ML model**: 98.94% detection accuracy
 - 🚨 **Suricata IDS** for real-time traffic monitoring
 - 📊 **Zeek** for network security monitoring
-- 🔥 **Automated pfSense blocking** of detected threats
-
-<sub><b>Stack:</b> Python · XGBoost · Suricata · Zeek · pfSense</sub>
+- 🔥 **Automated pfSense blocking**: 100% detection rate, 872 ms mean time-to-mitigate
 
 ---
 
@@ -235,19 +186,3 @@ flowchart LR
 | [Multimedia-Signal-Huffman-Fourier](https://github.com/ahhmedmostafaa/Multimedia-Signal-Huffman-Fourier) | Huffman compression and Fourier transform signal analysis |
 
 </details>
-
----
-
-### 📬 Let's Connect
-
-I'm actively looking for an **entry-level SOC Analyst** role and happy to talk about detection engineering, threat hunting, or anything security.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmedmostafahussein"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:a7medmostafa7777@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://ahhmedmostafaa.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <i>"Defending networks, one packet at a time."</i>
-</p>
