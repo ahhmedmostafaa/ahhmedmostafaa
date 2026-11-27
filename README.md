@@ -14,7 +14,7 @@
 ---
 
 ### 🧑‍💻 About Me
-- 🎓 Bachelor of Science in Computer Science
+- 🎓 **Bachelor of Computer Science** graduate
 - 🛡️ Specializing in **SOC Analysis**, **Detection Engineering**, **Incident Response**, **Vulnerability Assessment**, and **Network Defense**
 - 🧪 Hands-on experience with **Fortinet** and **Sophos** enterprise firewalls (policies, NAT, VPN tunnels)
 - 🌐 Networking foundation: VLANs, OSPF, static routing (CCNA training background)
