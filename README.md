@@ -112,6 +112,7 @@ Multi-layer network defense system combining:
 | Project | Description |
 |---|---|
 | [Network-Multi-Protocol-Routing](https://github.com/ahhmedmostafaa/Network-Multi-Protocol-Routing) | OSPF, RIP & EIGRP integration with route redistribution and Frame Relay |
+| [Branch-Office-Infrastructure-Lab](https://github.com/ahhmedmostafaa/Branch-Office-Infrastructure-Lab) | MikroTik dual-WAN failover, Windows Server 2022 AD, DHCP relay, GPO baseline, and WireGuard management VPN |
 | [Wireless-Campus-Network](https://github.com/ahhmedmostafaa/Wireless-Campus-Network) | Multi-floor wireless network design with WPA2 and per-floor SSIDs |
 | [Campus-Network-EtherChannel](https://github.com/ahhmedmostafaa/Campus-Network-EtherChannel) | Departmental VLANs with redundant EtherChannel links and port security |
 
