@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmedmostafahussein"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:a7medmostafa7777@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://ahmedmostafahussein.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://ahhmedmostafaa.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 </p>
 
 ---
@@ -76,14 +76,14 @@
 
 ### 🚀 Featured Projects
 
-#### 🛡️ [SOC Home Lab: SIEM, Detection Engineering & SOAR](https://github.com/ahmedmostafahussein/SOC-SIEM-SOAR-HomeLab)
+#### 🛡️ [SOC Home Lab: SIEM, Detection Engineering & SOAR](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab)
 Enterprise-style SOC built from scratch:
 - 📊 **Splunk SIEM** fed by Sysmon, Windows audit policy, and pfSense logs across an Active Directory domain
 - 🎯 **10 custom detections** mapped to **MITRE ATT&CK**, each validated against a real attack
 - 🔍 **4 threat hunts** and hybrid **Azure** monitoring over a secure tunnel
 - 🤖 **Shuffle SOAR** with threat-intel enrichment, Telegram approval, and automated pfSense blocking
 
-#### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahmedmostafahussein/AI_Powered_Cybersecurity_Lab)
+#### 🔐 [AI-Powered Cybersecurity Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab)
 Multi-layer network defense system combining:
 - 🤖 **XGBoost ML model**: 98.94% detection accuracy
 - 🚨 **Suricata IDS** for real-time traffic monitoring
@@ -100,8 +100,8 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [SOC-SIEM-SOAR-HomeLab](https://github.com/ahmedmostafahussein/SOC-SIEM-SOAR-HomeLab) | Splunk SIEM, 10 MITRE-mapped detections, threat hunting, Azure hybrid monitoring, and Shuffle SOAR automation |
-| [AI_Powered_Cybersecurity_Lab](https://github.com/ahmedmostafahussein/AI_Powered_Cybersecurity_Lab) | XGBoost + Suricata + Zeek detection pipeline with automated pfSense blocking |
+| [SOC-SIEM-SOAR-HomeLab](https://github.com/ahhmedmostafaa/SOC-SIEM-SOAR-HomeLab) | Splunk SIEM, 10 MITRE-mapped detections, threat hunting, Azure hybrid monitoring, and Shuffle SOAR automation |
+| [AI_Powered_Cybersecurity_Lab](https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab) | XGBoost + Suricata + Zeek detection pipeline with automated pfSense blocking |
 
 </details>
 
@@ -111,10 +111,10 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [Network-Multi-Protocol-Routing](https://github.com/ahmedmostafahussein/Network-Multi-Protocol-Routing) | OSPF, RIP & EIGRP integration with route redistribution and Frame Relay |
-| [Branch-Office-Infrastructure-Lab](https://github.com/ahmedmostafahussein/Branch-Office-Infrastructure-Lab) | MikroTik dual-WAN failover, Windows Server 2022 AD, DHCP relay, GPO baseline, and WireGuard management VPN |
-| [Wireless-Campus-Network](https://github.com/ahmedmostafahussein/Wireless-Campus-Network) | Multi-floor wireless network design with WPA2 and per-floor SSIDs |
-| [Campus-Network-EtherChannel](https://github.com/ahmedmostafahussein/Campus-Network-EtherChannel) | Departmental VLANs with redundant EtherChannel links and port security |
+| [Network-Multi-Protocol-Routing](https://github.com/ahhmedmostafaa/Network-Multi-Protocol-Routing) | OSPF, RIP & EIGRP integration with route redistribution and Frame Relay |
+| [Branch-Office-Infrastructure-Lab](https://github.com/ahhmedmostafaa/Branch-Office-Infrastructure-Lab) | MikroTik dual-WAN failover, Windows Server 2022 AD, DHCP relay, GPO baseline, and WireGuard management VPN |
+| [Wireless-Campus-Network](https://github.com/ahhmedmostafaa/Wireless-Campus-Network) | Multi-floor wireless network design with WPA2 and per-floor SSIDs |
+| [Campus-Network-EtherChannel](https://github.com/ahhmedmostafaa/Campus-Network-EtherChannel) | Departmental VLANs with redundant EtherChannel links and port security |
 
 </details>
 
@@ -124,10 +124,10 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [ML-California-Housing-Comparison](https://github.com/ahmedmostafahussein/ML-California-Housing-Comparison) | 6 ML algorithms implemented from scratch and benchmarked against scikit-learn |
-| [Shortest-Path-Finder](https://github.com/ahmedmostafahussein/Shortest-Path-Finder) | UCS vs A* search comparison with interactive graph visualization |
-| [NLP-Text-Summarization](https://github.com/ahmedmostafahussein/NLP-Text-Summarization) | Extractive text summarization using TF-IDF on CNN/Daily Mail |
-| [Speech-Processing-Emotion-Transcription](https://github.com/ahmedmostafahussein/Speech-Processing-Emotion-Transcription) | Speech-to-text (Wav2Vec2) and emotion recognition (MFCC + SVM) |
+| [ML-California-Housing-Comparison](https://github.com/ahhmedmostafaa/ML-California-Housing-Comparison) | 6 ML algorithms implemented from scratch and benchmarked against scikit-learn |
+| [Shortest-Path-Finder](https://github.com/ahhmedmostafaa/Shortest-Path-Finder) | UCS vs A* search comparison with interactive graph visualization |
+| [NLP-Text-Summarization](https://github.com/ahhmedmostafaa/NLP-Text-Summarization) | Extractive text summarization using TF-IDF on CNN/Daily Mail |
+| [Speech-Processing-Emotion-Transcription](https://github.com/ahhmedmostafaa/Speech-Processing-Emotion-Transcription) | Speech-to-text (Wav2Vec2) and emotion recognition (MFCC + SVM) |
 
 </details>
 
@@ -137,8 +137,8 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [IoT-Wifi-RC-Car](https://github.com/ahmedmostafahussein/IoT-Wifi-RC-Car) | WiFi/Bluetooth controlled car with obstacle sensing |
-| [Embedded-Arduino-Project](https://github.com/ahmedmostafahussein/Embedded-Arduino-Project) | Smart Door system: ultrasonic sensing, servo control, WiFi via ESP8266 |
+| [IoT-Wifi-RC-Car](https://github.com/ahhmedmostafaa/IoT-Wifi-RC-Car) | WiFi/Bluetooth controlled car with obstacle sensing |
+| [Embedded-Arduino-Project](https://github.com/ahhmedmostafaa/Embedded-Arduino-Project) | Smart Door system: ultrasonic sensing, servo control, WiFi via ESP8266 |
 
 </details>
 
@@ -148,11 +148,11 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [Banking-App-Flutter](https://github.com/ahmedmostafahussein/Banking-App-Flutter) | Cross-platform mobile banking UI built with Flutter |
-| [Airline-Reservation-System](https://github.com/ahmedmostafahussein/Airline-Reservation-System) | Java Swing + SQL airline reservation system |
-| [Bank-App-System-Design](https://github.com/ahmedmostafahussein/Bank-App-System-Design) | Full UML system analysis & design case study |
-| [Image-Processing-WinForms](https://github.com/ahmedmostafahussein/Image-Processing-WinForms) | C# desktop app for pixel-level image processing |
-| [Bird-Game-Unity](https://github.com/ahmedmostafahussein/Bird-Game-Unity) | Flappy Bird-style 2D game built in Unity/C# |
+| [Banking-App-Flutter](https://github.com/ahhmedmostafaa/Banking-App-Flutter) | Cross-platform mobile banking UI built with Flutter |
+| [Airline-Reservation-System](https://github.com/ahhmedmostafaa/Airline-Reservation-System) | Java Swing + SQL airline reservation system |
+| [Bank-App-System-Design](https://github.com/ahhmedmostafaa/Bank-App-System-Design) | Full UML system analysis & design case study |
+| [Image-Processing-WinForms](https://github.com/ahhmedmostafaa/Image-Processing-WinForms) | C# desktop app for pixel-level image processing |
+| [Bird-Game-Unity](https://github.com/ahhmedmostafaa/Bird-Game-Unity) | Flappy Bird-style 2D game built in Unity/C# |
 
 </details>
 
@@ -162,11 +162,11 @@ Multi-layer network defense system combining:
 
 | Project | Description |
 |---|---|
-| [Datastructures-Bank-Management](https://github.com/ahmedmostafahussein/Datastructures-Bank-Management) | Bank system: UML design + two linked-list implementations (OOP vs procedural) |
-| [Algorithms-Analysis-Lab](https://github.com/ahmedmostafahussein/Algorithms-Analysis-Lab) | Sort/search algorithms with Big-O complexity analysis |
-| [OS-CPU-Scheduling-Simulator](https://github.com/ahmedmostafahussein/OS-CPU-Scheduling-Simulator) | Priority scheduling simulator with Gantt chart visualization |
-| [Cpp-Math-Exercises](https://github.com/ahmedmostafahussein/Cpp-Math-Exercises) | Discrete math (logic, probability) and numerical interpolation methods |
-| [Multimedia-Signal-Huffman-Fourier](https://github.com/ahmedmostafahussein/Multimedia-Signal-Huffman-Fourier) | Huffman compression and Fourier transform signal analysis |
+| [Datastructures-Bank-Management](https://github.com/ahhmedmostafaa/Datastructures-Bank-Management) | Bank system: UML design + two linked-list implementations (OOP vs procedural) |
+| [Algorithms-Analysis-Lab](https://github.com/ahhmedmostafaa/Algorithms-Analysis-Lab) | Sort/search algorithms with Big-O complexity analysis |
+| [OS-CPU-Scheduling-Simulator](https://github.com/ahhmedmostafaa/OS-CPU-Scheduling-Simulator) | Priority scheduling simulator with Gantt chart visualization |
+| [Cpp-Math-Exercises](https://github.com/ahhmedmostafaa/Cpp-Math-Exercises) | Discrete math (logic, probability) and numerical interpolation methods |
+| [Multimedia-Signal-Huffman-Fourier](https://github.com/ahhmedmostafaa/Multimedia-Signal-Huffman-Fourier) | Huffman compression and Fourier transform signal analysis |
 
 </details>
 
